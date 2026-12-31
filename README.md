@@ -2,7 +2,7 @@
 
 Patent and intellectual property jobs in the US at law firms and companies. Patent agents, technical specialists and scientists come first, then law student programs, attorneys, and paralegal and docketing roles.
 
-**121 jobs free to open, no account needed.** Updated December 31, 2026, once a day, from employers' and recruiters' own career sites. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/law/patent-ip-litigation?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-search).
+**121 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' and recruiters' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/law/patent-ip-litigation?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-search).
 
 **A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-account).
 
