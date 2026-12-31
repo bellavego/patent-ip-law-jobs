@@ -1,16 +1,16 @@
 # Patent Jobs and Intellectual Property Law Jobs
 
-Patent and intellectual property jobs in the US at law firms and companies. Patent agents, technical specialists and scientists come first, then law student programs, attorneys, and paralegal and docketing roles.
+Patent and intellectual property jobs in the US at law firms and companies.
 
-**121 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' and recruiters' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/law/patent-ip-litigation?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-search).
+**121 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/patent-ip-litigation?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-search).
 
-**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-account).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
 **Closing in the next 60 days (8 jobs)**
 
-- **Dec 31** · [Patent Prosecution Associate (1-3 years): Boulder, Boise, Denver or Salt Lake…](https://www.bellavego.com/jobs/holland-and-hart-patent-prosecution-associate-1-3-years-boulder-boise-denver-or-salt-la-bd4d867?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-closing) · Holland and Hart · Boulder, CO +3
+- **Dec 31** · [Patent Prosecution Associate (1-3 years): Boulder, Boise, Denver or Salt Lake…](https://www.bellavego.com/jobs/holland-and-hart-patent-prosecution-associate-1-3-years-boulder-boise-denver-or-salt-la-bd4d867?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-closing) · Holland and Hart · Boulder, CO +3 · $200K-$220K a year
 - **Jan 29** · [1L Patent Summer Program 2027](https://www.bellavego.com/jobs/cooley-1l-patent-summer-program-2027-621127c?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-closing) · Cooley · See posting · [1 more at Cooley](https://www.bellavego.com/firms/cooley/1l-summer?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.closing-more)
-- **Feb 4** · [2028 Summer Clerk - Patent Litigation (Denver)](https://www.bellavego.com/jobs/holland-and-hart-2028-summer-clerk-patent-litigation-denver-5726796?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-closing) · Holland and Hart · Denver, CO
+- **Feb 4** · [2028 Summer Clerk - Patent Litigation (Denver)](https://www.bellavego.com/jobs/holland-and-hart-2028-summer-clerk-patent-litigation-denver-5726796?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-closing) · Holland and Hart · Denver, CO · $200K yearly rate
 - **Feb 26** · [2027 Scientific Advisor and Patent Agent (SAPA) Intern](https://www.bellavego.com/jobs/vorys-2027-scientific-advisor-and-patent-agent-sapa-intern-a1f9fef?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-closing) · Vorys · Houston, TX
 - **Feb 28** · [2027 1L + 2028 2L Two-Summer Patent Program for Patent Litigation](https://www.bellavego.com/jobs/morrison-foerster-2027-1l-2028-2l-two-summer-patent-program-for-patent-litigation-af7aeb1?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-closing) · Morrison Foerster · Austin, TX +7 · [1 more at Morrison Foerster](https://www.bellavego.com/firms/morrison-foerster/1l-summer?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
@@ -26,6 +26,8 @@ Jump to: [Patent agents, technical specialists and scientists (10)](#patent-agen
 - [Assistant IP Counsel](https://www.bellavego.com/jobs/raytheon-assistant-ip-counsel-4cbeaa1?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.top-free) · Raytheon · East Hartford, CT · posted Dec 23
 
 **Closest lists:** [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [2L Summer Associate Programs, Summer 2028](https://github.com/bellavego/2l-summer-associate-2028) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) · [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs)
+
+Patent agents, technical specialists and scientists come first, then law student programs, attorneys, and paralegal and docketing roles.
 
 **128 open postings from 56 employers on our board** (121 different jobs; some are posted once per office).
 
