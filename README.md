@@ -28,12 +28,6 @@ Jump to: [Patent agents, technical specialists and scientists (10)](#patent-agen
 
 Patent agents, technical specialists and scientists come first, then law student programs, attorneys, and paralegal and docketing roles.
 
-**128 open postings from 56 employers on our board** (121 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** DLA Piper (8), Greenberg Traurig (8), Armstrong Teasdale (6), Harness IP (6), Hogan Lovells (5), Charles River Associates (4). 70 postings state pay and 7 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/patent-ip-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## Patent agents, technical specialists and scientists (10)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
@@ -179,6 +173,14 @@ Patent agents, technical specialists and scientists come first, then law student
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.firm) | [Senior Associate (Intellectual Property practice)](https://www.bellavego.com/jobs/charles-river-associates-senior-associate-intellectual-property-practice-5f4b3be?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.role) | Chicago, IL +3 | 6+ yrs | $130K-$153K | Dec 9 | [Apply](https://www.bellavego.com/jobs/charles-river-associates-senior-associate-intellectual-property-practice-5f4b3be?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.apply) |
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.firm) | [Associate Principal (Intellectual Property practice)](https://www.bellavego.com/jobs/charles-river-associates-associate-principal-intellectual-property-practice-2bbe2b0?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.role) | Chicago, IL +3 | 7+ yrs | $140K-$170K | Dec 6 | [Apply](https://www.bellavego.com/jobs/charles-river-associates-associate-principal-intellectual-property-practice-2bbe2b0?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.apply) |
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.firm) | [Consulting Associate (Intellectual Property practice)](https://www.bellavego.com/jobs/charles-river-associates-consulting-associate-intellectual-property-practice-0f140ea?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.role) | Chicago, IL +3 | 2+ yrs | $100K-$127K | Dec 6 | [Apply](https://www.bellavego.com/jobs/charles-river-associates-consulting-associate-intellectual-property-practice-0f140ea?utm_source=github&utm_medium=list&utm_campaign=patent-ip-law-jobs&utm_content=patent-ip-law-jobs.apply) |
+
+## This list in numbers
+
+**128 open postings from 56 employers on our board** (121 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** DLA Piper (8), Greenberg Traurig (8), Armstrong Teasdale (6), Harness IP (6), Hogan Lovells (5), Charles River Associates (4). 70 postings state pay and 7 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/patent-ip-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
